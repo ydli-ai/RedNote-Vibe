@@ -1,3 +1,5 @@
+
+
 # RedNote-Vibe Dataset
 
 [English](README.md) | [中文](README_zh.md)
@@ -79,7 +81,7 @@ python quick_start.py
 ```
 
 This script will:
-1. Load the human and AI-generated datasets
+1. Load the human and AI-generated datasets from `datasets/`
 2. Prepare balanced training/validation/test splits
 3. Fine-tune a BERT model for binary classification
 4. Evaluate performance and show prediction examples
